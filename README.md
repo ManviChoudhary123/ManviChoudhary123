@@ -11,7 +11,7 @@ I build full-stack web applications with ASP.NET Core, C#, SQL Server and React,
 - **AI:** integrating AI into .NET applications
 
 ## Experience
-Software Engineer, Flentis India Pvt. Ltd. (Aug 2023 – present)
+Software Engineer, Flentis India Pvt. Ltd.
 
 ## Education
 MBA, Data Science & Analytics, Jain University (2024 – 2026)
