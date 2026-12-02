@@ -2,7 +2,7 @@
 
 Software Engineer · .NET & AI · Delhi, India
 
-I build full-stack web applications with ASP.NET Core, C#, SQL Server and React, and I integrate AI features into .NET applications. Open to roles in Germany, the UK and India.
+I build full-stack web applications with ASP.NET Core, C#, SQL Server and React, and I integrate AI features into .NET applications. Open to relocation.
 
 ## Skills
 - **Backend:** C#, ASP.NET Core, ADO.NET, REST APIs
